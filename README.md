@@ -6,6 +6,7 @@
 - 站点：<https://kongxia114.github.io/>
 - 文章源：<https://github.com/kongxia114/kongxia114.github.io/issues>
 - 订阅：<https://kongxia114.github.io/data/feed.xml>
+- 启动器：<https://kongxia114.github.io/Mosslight-Launcher/>
 
 ## 怎么写一篇新文章
 
