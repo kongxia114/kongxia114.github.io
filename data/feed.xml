@@ -5,8 +5,15 @@
     <link>https://kongxia114.github.io/</link>
     <description>红石、Minecraft 模组、代码与折腾日常</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 29 Oct 2026 20:48:23 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:46:27 GMT</lastBuildDate>
     <atom:link href="https://kongxia114.github.io/data/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>MHY自动签到已死</title>
+      <link>https://kongxia114.github.io/#/post/14</link>
+      <guid isPermaLink="false">issue-14@kongxia114</guid>
+      <pubDate>Sun, 06 Dec 2026 03:46:13 GMT</pubDate>
+      <description>MHY自动签到已死，每日手动把</description>
+    </item>
     <item>
       <title>关于Minecraft-Forbric-mod-loader对于本项目的个人观点</title>
       <link>https://kongxia114.github.io/#/post/12</link>

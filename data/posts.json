@@ -1,10 +1,22 @@
 {
-  "generated_at": "2026-10-29T20:48:23.900Z",
+  "generated_at": "2026-12-06T03:46:27.600Z",
   "repo": "kongxia114/kongxia114.github.io",
   "source": "https://github.com/kongxia114/kongxia114.github.io/issues",
   "site": "https://kongxia114.github.io/",
-  "count": 8,
+  "count": 9,
   "issues": [
+    {
+      "number": 14,
+      "title": "MHY自动签到已死",
+      "body": "MHY自动签到已死，每日手动把",
+      "state": "open",
+      "created_at": "2026-12-06T03:46:13Z",
+      "updated_at": "2026-12-06T03:46:13Z",
+      "comments": 0,
+      "labels": [],
+      "html_url": "https://github.com/kongxia114/kongxia114.github.io/issues/14",
+      "author": "kongxia114"
+    },
     {
       "number": 12,
       "title": "关于Minecraft-Forbric-mod-loader对于本项目的个人观点",
